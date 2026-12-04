@@ -1,0 +1,138 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Apprenez Excel pas à pas avec 10 chapitres, des exemples guidés, des exercices pratiques et un quiz final.">
+<title>Excel débutant — 10 chapitres | Hoping_Service</title>
+<script src="../assets/js/auth-guard.js"></script>
+<script src="../assets/js/progress.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/excel-program.css">
+</head>
+<body class="excel-course-page">
+<nav class="navbar navbar-dark navbar-custom py-3"><div class="container"><a class="navbar-brand fw-bold" href="../dashboard.html"><i class="bi bi-arrow-left me-2"></i>Mes formations</a><a href="#positionnement" class="nav-link-soft">Quiz final <i class="bi bi-arrow-down-short ms-1"></i></a></div></nav>
+<main class="container py-4 py-lg-5">
+<section class="excel-hero mb-4"><div class="row align-items-center g-4"><div class="col-lg-8"><span class="excel-eyebrow"><i class="bi bi-mortarboard"></i> PARCOURS GUIDÉ · NIVEAU DÉBUTANT</span><h1>Excel, de zéro à vos premiers tableaux de bord</h1><p>Un parcours progressif et concret pour apprendre à organiser vos données, automatiser vos calculs et présenter des résultats clairs.</p><div class="excel-facts"><span><i class="bi bi-collection"></i> 10 chapitres</span><span><i class="bi bi-clock"></i> 5 à 7 heures</span><span><i class="bi bi-laptop"></i> Exercices pratiques</span><span><i class="bi bi-infinity"></i> À votre rythme</span></div></div><div class="col-lg-4"><div class="progress-card"><div class="d-flex justify-content-between mb-2"><strong>Votre progression</strong><span id="progressLabel">0 / 10</span></div><div class="progress"><div id="progressBar" class="progress-bar" style="width:0%"></div></div><small id="progressHint">Validez un chapitre après avoir réalisé son activité.</small></div></div></div></section>
+<div class="excel-practice-note"><i class="bi bi-info-circle"></i><p>Pour suivre les exercices, ouvrez Excel ou LibreOffice Calc à côté du cours. Les noms de certains boutons peuvent varier selon la version.</p></div>
+<section class="excel-outcomes mb-5"><div><i class="bi bi-bullseye"></i><strong>À la fin du parcours, vous saurez</strong></div><span>Créer un tableau organisé</span><span>Utiliser les formules essentielles</span><span>Trier et filtrer des données</span><span>Construire un graphique lisible</span></section>
+<div class="row g-4"><section class="col-lg-8"><div class="sessions-panel"><div class="sessions-heading"><div><span class="section-kicker green mb-2">LE PARCOURS</span><h2>Les 10 chapitres</h2></div><span class="text-muted small">Progressez à votre rythme</span></div><div class="session-list" id="sessionList">
+<article class="session-item"><span class="session-number">01</span><div class="session-copy"><h3>Prendre en main Excel</h3><p>Repérer le ruban, le classeur, les feuilles, les lignes, les colonnes et les cellules. Créer, enregistrer et retrouver un fichier.</p><details class="chapter-lesson"><summary>Lire le cours et suivre les étapes</summary><div class="lesson-content"><p>Excel organise les informations dans un <strong>classeur</strong>, c’est-à-dire le fichier. Un classeur peut contenir plusieurs <strong>feuilles</strong>. Chaque feuille ressemble à une grande grille : les colonnes portent des lettres, les lignes des numéros, et leur croisement forme une cellule.</p><div class="lesson-example"><strong>Exemple</strong><p>La cellule <code>B4</code> se trouve dans la colonne B et la ligne 4. La zone <code>B4:B8</code> désigne toutes les cellules de B4 à B8.</p></div><p><strong>Pas à pas :</strong> ouvrez Excel, créez un classeur vierge, cliquez sur A1 et saisissez « Produit ». Appuyez sur Entrée, puis enregistrez avec <kbd>Ctrl</kbd> + <kbd>S</kbd>. Choisissez un dossier et un nom facile à retrouver, par exemple <code>Exercice_Excel.xlsx</code>.</p><p><strong>À faire :</strong> ajoutez une deuxième feuille avec le bouton « + », renommez-la « Notes », puis revenez à la première feuille.</p></div></details><span class="session-tag">Objectif : naviguer et enregistrer un classeur</span></div><label class="session-check"><input type="checkbox" data-session="1"><span>Terminé</span></label></article>
+<article class="session-item"><span class="session-number">02</span><div class="session-copy"><h3>Saisir et organiser des données</h3><p>Entrer du texte, des nombres et des dates, modifier une cellule, recopier une série et structurer une liste propre.</p><details class="chapter-lesson"><summary>Lire le cours et suivre les étapes</summary><div class="lesson-content"><p>Une cellule peut contenir du texte (un nom), un nombre (un prix) ou une date. Cliquez dans la cellule, tapez la valeur et validez avec Entrée. Pour corriger, sélectionnez la cellule et retapez, ou appuyez sur <kbd>F2</kbd> pour modifier son contenu.</p><div class="lesson-example"><strong>Exemple de liste propre</strong><p>Placez un seul titre par colonne : <code>Date | Dépense | Montant</code>. Inscrivez une dépense par ligne et évitez les lignes vides au milieu de la liste.</p></div><p>La petite poignée en bas à droite d’une cellule permet de recopier une valeur ou de prolonger une série. Par exemple, saisissez « Janvier » puis faites glisser la poignée vers le bas : Excel propose les mois suivants.</p><p><strong>À faire :</strong> créez trois colonnes Date, Dépense et Montant, puis saisissez cinq achats de la semaine. Vérifiez que les montants sont bien reconnus comme nombres.</p></div></details><span class="session-tag">Mini-défi : préparer une liste de dépenses</span></div><label class="session-check"><input type="checkbox" data-session="2"><span>Terminé</span></label></article>
+<article class="session-item"><span class="session-number">03</span><div class="session-copy"><h3>Construire un tableau lisible</h3><p>Mettre en forme les titres, ajuster les colonnes, appliquer les formats monétaires et de date, et utiliser les styles de tableau.</p><details class="chapter-lesson"><summary>Lire le cours et suivre les étapes</summary><div class="lesson-content"><p>Une mise en forme aide à lire les données, mais ne change pas leur valeur. Sélectionnez une colonne de montants et choisissez le format Monétaire ; sélectionnez les dates et appliquez un format de date cohérent. Ajustez une largeur de colonne en faisant glisser la bordure de son en-tête.</p><div class="lesson-example"><strong>Bonnes pratiques</strong><p>Gardez une ligne d’en-têtes claire, une seule information par colonne et le même format dans toute une colonne. Évitez de fusionner les cellules dans une liste destinée au tri ou au filtre.</p></div><p>Pour transformer une liste en tableau, cliquez dans les données puis choisissez <strong>Mettre sous forme de tableau</strong> (ou <kbd>Ctrl</kbd> + <kbd>T</kbd>). Vérifiez que l’option « Mon tableau comporte des en-têtes » est activée.</p><p><strong>À faire :</strong> mettez en forme votre liste du chapitre 2 : titres en gras, montants en euros, dates homogènes, puis appliquez un style de tableau.</p></div></details><span class="session-tag">Mini-défi : mettre en forme un suivi de ventes</span></div><label class="session-check"><input type="checkbox" data-session="3"><span>Terminé</span></label></article>
+<article class="session-item"><span class="session-number">04</span><div class="session-copy"><h3>Effectuer ses premiers calculs</h3><p>Écrire une formule avec +, −, × et ÷, utiliser les références de cellules et comprendre la recopie automatique.</p><details class="chapter-lesson"><summary>Lire le cours et suivre les étapes</summary><div class="lesson-content"><p>Dans Excel, toute formule commence par le signe <code>=</code>. Vous pouvez taper directement les nombres, mais il est préférable d’utiliser les références des cellules : le résultat se mettra à jour si les valeurs changent.</p><div class="lesson-example"><strong>Exemple : calculer un solde</strong><p>Si le revenu est en B2 et les dépenses en C2, tapez <code>=B2-C2</code> dans D2. Pour multiplier le prix en B3 par la quantité en C3, tapez <code>=B3*C3</code>. Les opérateurs sont <code>+</code>, <code>-</code>, <code>*</code> et <code>/</code>.</p></div><p>Après avoir saisi la formule, appuyez sur Entrée. Pour la recopier vers les lignes suivantes, sélectionnez la cellule puis faites glisser sa poignée de recopie vers le bas.</p><p><strong>À faire :</strong> ajoutez une colonne « Solde » à votre liste de dépenses et calculez le budget restant pour chaque ligne.</p></div></details><span class="session-tag">Mini-défi : calculer un total et un solde</span></div><label class="session-check"><input type="checkbox" data-session="4"><span>Terminé</span></label></article>
+<article class="session-item"><span class="session-number">05</span><div class="session-copy"><h3>Utiliser les fonctions essentielles</h3><p>Calculer avec SOMME, MOYENNE, MIN, MAX et NB. Lire la structure d’une fonction et corriger une erreur simple.</p><details class="chapter-lesson"><summary>Lire le cours et suivre les étapes</summary><div class="lesson-content"><p>Une fonction est une formule prête à l’emploi. Elle commence par <code>=</code>, suivie de son nom et des cellules à analyser. Une plage s’écrit avec deux-points : <code>B2:B8</code> signifie de B2 jusqu’à B8.</p><div class="lesson-example"><strong>Fonctions utiles</strong><p><code>=SOMME(B2:B8)</code> additionne les valeurs ; <code>=MOYENNE(B2:B8)</code> calcule leur moyenne ; <code>=MIN(B2:B8)</code> et <code>=MAX(B2:B8)</code> trouvent la plus petite et la plus grande valeur ; <code>=NB(B2:B8)</code> compte les cellules contenant des nombres.</p></div><p>Une fonction peut aussi calculer seulement les valeurs qui répondent à un critère. Par exemple, <code>=SOMME.SI(B2:B20;G2;D2:D20)</code> additionne les montants de D2:D20 lorsque la catégorie de la même ligne correspond à G2. Le point-virgule sépare ici les paramètres.</p><p>Vous pouvez saisir la formule dans une cellule vide, ou utiliser le bouton Somme automatique (Σ) après avoir sélectionné la cellule sous vos nombres. Selon les paramètres régionaux, Excel peut utiliser un autre séparateur entre les paramètres.</p><p><strong>À faire :</strong> sous votre liste, calculez la dépense totale, la moyenne et la dépense la plus élevée.</p></div></details><span class="session-tag">Mini-défi : résumer les résultats d’une classe</span></div><label class="session-check"><input type="checkbox" data-session="5"><span>Terminé</span></label></article>
+<article class="session-item"><span class="session-number">06</span><div class="session-copy"><h3>Comprendre les références de cellules</h3><p>Différencier références relatives et absolues, utiliser $A$1 et recopier une formule sans déplacer une valeur fixe.</p><details class="chapter-lesson"><summary>Lire le cours et suivre les étapes</summary><div class="lesson-content"><p>Une référence relative change quand on recopie une formule. Si D2 contient <code>=B2-C2</code> et que vous la recopiez en D3, Excel adapte la formule en <code>=B3-C3</code>. C’est utile pour appliquer le même calcul à plusieurs lignes.</p><div class="lesson-example"><strong>Garder une cellule fixe</strong><p>Placez le taux de TVA en B1, par exemple <code>0,16</code>. Si le prix hors taxe est en A2, écrivez <code>=A2*(1+$B$1)</code> en C2. Les signes <code>$</code> fixent la colonne B et la ligne 1 quand vous recopiez la formule.</p></div><p>Une référence comme <code>B1</code> est relative ; <code>$B$1</code> est absolue. Dans Excel, la touche <kbd>F4</kbd> peut ajouter ou faire défiler les signes dollars après avoir sélectionné une référence dans la formule.</p><p><strong>À faire :</strong> calculez le prix TTC de plusieurs produits en utilisant le même taux placé dans une seule cellule.</p></div></details><span class="session-tag">Mini-défi : calculer un prix avec un taux fixe</span></div><label class="session-check"><input type="checkbox" data-session="6"><span>Terminé</span></label></article>
+<article class="session-item"><span class="session-number">07</span><div class="session-copy"><h3>Trier, filtrer et nettoyer une liste</h3><p>Trier dans le bon ordre, filtrer selon un critère, supprimer les doublons et repérer les erreurs de saisie courantes.</p><details class="chapter-lesson"><summary>Lire le cours et suivre les étapes</summary><div class="lesson-content"><p>Le tri réorganise les lignes selon une colonne : par exemple, une date de la plus ancienne à la plus récente ou un montant du plus grand au plus petit. Sélectionnez une cellule du tableau avant de choisir un tri, afin que toute la ligne reste ensemble.</p><div class="lesson-example"><strong>Filtrer sans supprimer</strong><p>Activez les filtres depuis l’onglet Données. La flèche dans l’en-tête permet de n’afficher que certaines catégories ou valeurs. Les lignes masquées restent dans le tableau : retirer le filtre les fait réapparaître.</p></div><p>Pour nettoyer une liste, vérifiez les espaces en trop, les dates incohérentes et les doublons. Avant de supprimer des doublons ou de remplacer des données, gardez une copie du fichier original.</p><p><strong>À faire :</strong> triez votre liste par montant, puis filtrez-la pour n’afficher qu’une catégorie de dépense.</p></div></details><span class="session-tag">Mini-défi : retrouver les commandes en retard</span></div><label class="session-check"><input type="checkbox" data-session="7"><span>Terminé</span></label></article>
+<article class="session-item"><span class="session-number">08</span><div class="session-copy"><h3>Analyser les données avec un graphique</h3><p>Choisir un graphique adapté, sélectionner les bonnes données et ajouter un titre et des libellés compréhensibles.</p><details class="chapter-lesson"><summary>Lire le cours et suivre les étapes</summary><div class="lesson-content"><p>Un graphique transforme des valeurs en image pour faciliter une comparaison. Les colonnes conviennent pour comparer des catégories ; une courbe montre une évolution au fil du temps. Utilisez un graphique circulaire seulement pour montrer des parts d’un même total.</p><div class="lesson-example"><strong>Créer un graphique en colonnes</strong><p>Sélectionnez les cellules contenant les mois et les ventes, y compris leurs titres. Dans l’onglet Insertion, choisissez un graphique en colonnes. Excel crée le graphique à partir de la sélection.</p></div><p>Donnez-lui un titre qui dit ce qu’il montre, par exemple « Ventes par mois ». Vérifiez que les étiquettes correspondent aux bonnes valeurs et évitez les effets 3D qui rendent les comparaisons difficiles.</p><p><strong>À faire :</strong> représentez les dépenses de votre liste par catégorie, puis ajoutez un titre et déplacez le graphique à côté du tableau.</p></div></details><span class="session-tag">Mini-défi : comparer les ventes par mois</span></div><label class="session-check"><input type="checkbox" data-session="8"><span>Terminé</span></label></article>
+<article class="session-item"><span class="session-number">09</span><div class="session-copy"><h3>Préparer et partager son document</h3><p>Régler l’orientation, les marges et la zone d’impression, vérifier l’aperçu, puis exporter un tableau en PDF.</p><details class="chapter-lesson"><summary>Lire le cours et suivre les étapes</summary><div class="lesson-content"><p>Avant d’imprimer, ouvrez l’aperçu avant impression. Il montre les coupures de pages et aide à repérer les colonnes qui débordent. Pour un tableau large, choisissez l’orientation Paysage ; pour une courte liste, Portrait convient souvent.</p><div class="lesson-example"><strong>Mettre le tableau sur une page</strong><p>Dans Mise en page, définissez au besoin la zone d’impression, réduisez les marges et choisissez l’ajustement à une page en largeur. Évitez de réduire fortement le texte : une page lisible vaut mieux qu’une page minuscule.</p></div><p>Pour partager une version qui garde la même mise en page, choisissez Fichier puis Exporter ou Enregistrer sous et sélectionnez PDF. Conservez également le classeur Excel si le destinataire doit modifier les calculs.</p><p><strong>À faire :</strong> ouvrez l’aperçu de votre tableau, choisissez l’orientation appropriée et exportez-le en PDF.</p></div></details><span class="session-tag">Mini-défi : produire un relevé prêt à imprimer</span></div><label class="session-check"><input type="checkbox" data-session="9"><span>Terminé</span></label></article>
+<article class="session-item"><span class="session-number">10</span><div class="session-copy"><h3>Projet final : tableau de budget mensuel</h3><p>Créer un classeur de suivi avec catégories, formules, mise en forme, filtre et graphique, puis présenter son résultat.</p><details class="chapter-lesson"><summary>Suivre le projet pas à pas</summary><div class="lesson-content"><p><strong>Objectif :</strong> réaliser un classeur de budget avec deux feuilles nommées <code>Depenses</code> et <code>Revenus</code>. Dans Depenses, créez les colonnes Date, Catégorie, Description et Montant ; dans Revenus, inscrivez la source et le montant de chaque revenu.</p><ol><li>Ajoutez au moins cinq dépenses et trois revenus. Formatez les dates et les montants, puis mettez chaque liste sous forme de tableau.</li><li>Calculez les dépenses avec <code>=SOMME(Depenses!D2:D20)</code> et les revenus avec <code>=SOMME(Revenus!B2:B20)</code>.</li><li>Calculez le solde avec <code>=SOMME(Revenus!B2:B20)-SOMME(Depenses!D2:D20)</code>.</li><li>Créez un petit récapitulatif des catégories : inscrivez une catégorie en G2, puis calculez son total en H2 avec <code>=SOMME.SI(Depenses!B2:B20;G2;Depenses!D2:D20)</code>. Recopiez la formule pour les autres catégories.</li><li>À partir du récapitulatif, insérez un graphique en colonnes. Donnez-lui un titre explicite, par exemple « Dépenses par catégorie ».</li><li>Vérifiez vos totaux, essayez le filtre et exportez une version lisible en PDF.</li></ol><div class="lesson-example"><strong>Vérification finale</strong><p>Les formules se mettent à jour quand vous modifiez un montant ; le solde correspond bien aux revenus moins les dépenses ; le graphique a un titre ; les tableaux et le PDF restent faciles à lire.</p></div><p>Vous pouvez maintenant cocher le chapitre 10. Gardez votre classeur comme preuve de réalisation ou présentez-le à votre formateur.</p></div></details><span class="session-tag">Projet pratique · Réinvestir les acquis</span></div><label class="session-check"><input type="checkbox" data-session="10"><span>Terminé</span></label></article>
+</div></div></section><aside class="col-lg-4"><div class="course-side-card mb-3"><span class="side-icon">✓</span><h2>À la fin du parcours</h2><p>Vous saurez créer et mettre en forme un tableau, automatiser des calculs simples, filtrer des données et présenter vos résultats.</p></div><div class="course-side-card mb-3"><span class="side-icon side-icon-teal">★</span><h2>Comment réussir</h2><p>Ouvrez Excel pendant chaque séance et refaites les manipulations vous-même. La pratique aide à retenir.</p></div><div class="course-side-card trainer-card"><span class="side-icon side-icon-dark">EG</span><h2>Votre formateur</h2><p>Espérant GENDANU<br><span>Formateur IT & Data Analyst</span></p><a href="../a-propos.html">En savoir plus →</a></div></aside></div><footer class="course-footer">Hoping_Service · Formation pratique en bureautique</footer></main>
+<section class="excel-profile my-5" id="positionnement">
+    <div class="profile-intro"><span class="excel-profile-icon"><i class="bi bi-person-check"></i></span><div><span class="excel-profile-kicker">POUR TERMINER</span><h2>Quiz final et profil de compétences</h2><p>Vous avez parcouru les 10 chapitres : répondez à ces questions pour vérifier vos acquis et obtenir un conseil pour la suite. Le quiz est indicatif et sans note.</p></div><span class="profile-time"><i class="bi bi-stopwatch"></i> 3 min</span></div>
+    <form id="profileQuiz" class="profile-quiz">
+        <fieldset><legend>1. Dans Excel, un classeur est…</legend><label><input type="radio" name="q1" value="a" required> Un fichier qui peut contenir plusieurs feuilles</label><label><input type="radio" name="q1" value="b"> Une seule cellule</label><label><input type="radio" name="q1" value="c"> Une formule de calcul</label></fieldset>
+        <fieldset><legend>2. Que désigne la référence B4 ?</legend><label><input type="radio" name="q2" value="a" required> La ligne B et la colonne 4</label><label><input type="radio" name="q2" value="b"> La colonne B et la ligne 4</label><label><input type="radio" name="q2" value="c"> La feuille B du classeur 4</label></fieldset>
+        <fieldset><legend>3. Quel signe commence une formule Excel ?</legend><label><input type="radio" name="q3" value="a" required> #</label><label><input type="radio" name="q3" value="b"> =</label><label><input type="radio" name="q3" value="c"> @</label></fieldset>
+        <fieldset><legend>4. Quelle formule additionne les cellules A1 à A5 (Excel en français) ?</legend><label><input type="radio" name="q4" value="a" required> =MOYENNE(A1:A5)</label><label><input type="radio" name="q4" value="b"> =SOMME(A1:A5)</label><label><input type="radio" name="q4" value="c"> =TOTAL(A1-A5)</label></fieldset>
+        <fieldset><legend>5. À quoi sert le filtre d’un tableau ?</legend><label><input type="radio" name="q5" value="a" required> À afficher les lignes qui répondent à un critère</label><label><input type="radio" name="q5" value="b"> À supprimer définitivement les autres lignes</label><label><input type="radio" name="q5" value="c"> À changer la police de toutes les cellules</label></fieldset>
+        <fieldset><legend>6. Que permet un graphique ?</legend><label><input type="radio" name="q6" value="a" required> De visualiser et comparer des données</label><label><input type="radio" name="q6" value="b"> De protéger le classeur par mot de passe</label><label><input type="radio" name="q6" value="c"> De corriger automatiquement les formules</label></fieldset>
+    </form>
+    <div class="profile-quiz-actions"><button class="btn btn-brand" type="submit" form="profileQuiz"><i class="bi bi-check2-circle me-2"></i>Voir mon profil</button><button class="btn btn-link" id="resetProfile" type="button">Effacer mes réponses</button></div>
+    <div class="profile-result d-none" id="profileResult" role="status" aria-live="polite"></div>
+</section>
+<footer class="course-footer">Hoping_Service · Formation pratique en bureautique</footer>
+<script>
+(() => {
+    const checks = [...document.querySelectorAll('[data-session]')];
+    const label = document.getElementById('progressLabel');
+    const bar = document.getElementById('progressBar');
+    const hint = document.getElementById('progressHint');
+    const initial = HopingProgress.readAll()['MOD-BUR02'];
+
+    function renderProgress() {
+        const completed = checks.filter((check) => check.checked).length;
+        label.textContent = `${completed} / ${checks.length}`;
+        bar.style.width = `${completed * 100 / checks.length}%`;
+        hint.textContent = completed === checks.length
+            ? 'Bravo, parcours terminé !'
+            : completed ? 'Belle avancée, continuez à votre rythme.' : 'Validez un chapitre après avoir réalisé son activité.';
+    }
+
+    checks.forEach((check) => {
+        check.checked = (initial?.completedItems || []).includes(check.dataset.session);
+        check.addEventListener('change', () => {
+            const completed = checks.filter((item) => item.checked).map((item) => item.dataset.session);
+            HopingProgress.saveModule('MOD-BUR02', completed, checks.length);
+            renderProgress();
+        });
+    });
+    renderProgress();
+
+    const quiz = document.getElementById('profileQuiz');
+    const resultBox = document.getElementById('profileResult');
+    const correctAnswers = ['a', 'b', 'b', 'b', 'a', 'a'];
+
+    function showProfile(profile) {
+        if (!profile) { resultBox.classList.add('d-none'); resultBox.replaceChildren(); return; }
+        resultBox.classList.remove('d-none');
+        resultBox.replaceChildren();
+        const heading = document.createElement('strong');
+        heading.textContent = `${profile.level} · ${profile.score}/${profile.total} bonnes réponses`;
+        const recommendation = document.createElement('p');
+        recommendation.textContent = profile.recommendation;
+        resultBox.append(heading, recommendation);
+        if (profile.missed?.length) {
+            const corrections = document.createElement('p');
+            corrections.className = 'profile-corrections';
+            corrections.textContent = `À revoir : ${profile.missed.join(' · ')}`;
+            resultBox.append(corrections);
+        }
+    }
+
+    const savedProfile = HopingProgress.getProfile('MOD-BUR02');
+    if (savedProfile?.version === 2 && savedProfile.answers) {
+        savedProfile.answers.forEach((answer, index) => {
+            const option = quiz.querySelector(`input[name="q${index + 1}"][value="${answer}"]`);
+            if (option) option.checked = true;
+        });
+        showProfile(savedProfile);
+    }
+
+    quiz.addEventListener('submit', (event) => {
+        event.preventDefault();
+        if (!quiz.reportValidity()) return;
+        const answers = correctAnswers.map((_, index) => quiz.querySelector(`input[name="q${index + 1}"]:checked`).value);
+        const score = answers.reduce((total, answer, index) => total + (answer === correctAnswers[index] ? 1 : 0), 0);
+        let level, recommendation;
+        if (score <= 2) {
+            level = 'Profil débutant';
+            recommendation = 'Reprenez les chapitres 1 à 5 à votre rythme, puis refaites les mini-défis avant de réessayer le quiz.';
+        } else if (score <= 4) {
+            level = 'Bases en progression';
+            recommendation = 'Les bases sont là. Révisez surtout les chapitres 4 à 7 sur les formules, les références et le tri des données.';
+        } else {
+            level = 'Bases solides';
+            recommendation = 'Vous maîtrisez les notions essentielles. Refaites le projet final avec vos propres données pour consolider ces acquis.';
+        }
+        const explanations = [
+            'un classeur peut contenir plusieurs feuilles',
+            'B4 signifie colonne B, ligne 4',
+            'une formule commence par =',
+            'SOMME additionne une plage de cellules',
+            'un filtre affiche les lignes qui respectent un critère',
+            'un graphique aide à visualiser et comparer les données'
+        ];
+        const missed = answers.flatMap((answer, index) => answer === correctAnswers[index] ? [] : [explanations[index]]);
+        const profile = { version: 2, score, total: correctAnswers.length, level, recommendation, answers, missed };
+        HopingProgress.saveProfile('MOD-BUR02', profile);
+        showProfile(profile);
+    });
+
+    document.getElementById('resetProfile').addEventListener('click', () => {
+        quiz.reset();
+        HopingProgress.saveProfile('MOD-BUR02', null);
+        showProfile(null);
+    });
+})();
+</script></body></html>

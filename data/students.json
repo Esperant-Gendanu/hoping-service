@@ -1,14 +1,73 @@
 [
   {
-    "id": "DEV-2026-001",
-    "nom": "Kabasele",
-    "prenom": "Jean",
-    "promotion": "Web Dev 1"
+    "id": "TS-AB2026",
+    "nom": "BEYA",
+    "prenom": "Alice",
+    "promotion": "BUREAUTIQUE-1",
+    "modules": [
+      "MOD-INF01",
+      "MOD-BUR02",
+      "MOD-PRO03",
+      "MOD-IA04"
+    ]
   },
   {
-    "id": "EXC-2026-02",
-    "nom": "KOMI",
-    "prenom": "Pascal",
-    "promotion": "Web Dev 1"
+    "id": "TS-BK2026",
+    "nom": "Kikandu",
+    "prenom": "Bernisse",
+    "promotion": "BUREAUTIQUE-1",
+    "modules": [
+      "MOD-INF01",
+      "MOD-BUR02",
+      "MOD-PRO03",
+      "MOD-IA04"
+    ]
+  },
+  {
+    "id": "TS-CL2026",
+    "nom": "LILOKU",
+    "prenom": "CHRIST",
+    "promotion": "BUREAUTIQUE-1",
+    "modules": [
+      "MOD-INF01",
+      "MOD-BUR02",
+      "MOD-PRO03",
+      "MOD-IA04"
+    ]
+  },
+  {
+    "id": "TS-RL2026",
+    "nom": "LUPUNGU",
+    "prenom": "Renatte",
+    "promotion": "Bureautique",
+    "modules": [
+      "MOD-INF01",
+      "MOD-BUR02",
+      "MOD-PRO03",
+      "MOD-IA04"
+    ]
+  },
+  {
+    "id": "TS-AY2026",
+    "nom": "Yayogo",
+    "prenom": "Alice",
+    "promotion": "BUREAUTIQUE-1",
+    "modules": [
+     
+      "MOD-PRO03"
+      
+    ]
+  },
+  {
+    "id": "TS-AY2026",
+    "nom": "Isunzu",
+    "prenom": "William",
+    "promotion": "BUREAUTIQUE-1",
+    "modules": [
+      "MOD-INF01",
+      "MOD-BUR02",
+      "MOD-PRO03",
+      "MOD-IA04"
+    ]
   }
 ]

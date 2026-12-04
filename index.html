@@ -9,86 +9,30 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
-    <main class="site-shell d-flex align-items-center py-4 py-lg-5">
-        <div class="container">
-            <div class="login-card mx-auto">
-                <div class="row g-0">
-                    <section class="col-lg-6 login-visual p-4 p-md-5 d-flex flex-column justify-content-between">
-                        <div>
-                            <div class="d-flex align-items-center gap-3 mb-5">
-                                <span class="brand-mark"><i class="bi bi-mortarboard-fill"></i></span>
-                                <div>
-                                    <h1 class="h4 fw-bold mb-0">Hoping_Service</h1>
-                                    <p class="mb-0 opacity-75 small">Formation professionnelle & encadrement IT</p>
-                                </div>
-                            </div>
-
-                            <span class="section-kicker bg-white text-primary border-0 mb-3">
-                                <i class="bi bi-shield-check"></i> Espace apprenants
-                            </span>
-                            <h2 class="display-6 fw-bold mb-3">Apprendre, pratiquer, progresser.</h2>
-                            <p class="mb-4 opacity-75">
-                                Accédez à vos modules, supports et activités dans une plateforme claire, moderne et pensée pour les formations concrètes.
-                            </p>
-                        </div>
-
-                        <div class="d-flex flex-wrap gap-2">
-                            <span class="feature-pill bg-white border-0"><i class="bi bi-file-earmark-text"></i> Supports structurés</span>
-                            <span class="feature-pill bg-white border-0 teal"><i class="bi bi-person-workspace"></i> Formateur IT</span>
-                            <span class="feature-pill bg-white border-0 amber"><i class="bi bi-bar-chart-line"></i> Exercices pratiques</span>
-                        </div>
-                    </section>
-
-                    <section class="col-lg-6 p-4 p-md-5 bg-white">
-                        <div class="d-flex justify-content-end gap-2 mb-4">
-                            <a href="a-propos.html" class="btn btn-outline-brand btn-sm">
-                                <i class="bi bi-person-badge me-1"></i> À propos
-                            </a>
-                            <a href="admin.html" class="btn btn-outline-brand btn-sm">
-                                <i class="bi bi-shield-lock me-1"></i> Admin
-                            </a>
-                        </div>
-
-                        <div class="mb-4">
-                            <span class="section-kicker teal mb-3"><i class="bi bi-key"></i> Connexion sécurisée</span>
-                            <h2 class="h3 fw-bold mb-2">Bienvenue sur votre portail</h2>
-                            <p class="text-muted mb-0">Saisissez votre matricule pour accéder aux modules attribués à votre promotion.</p>
-                        </div>
-
-                        <form id="loginForm" novalidate>
-                            <div class="mb-3">
-                                <label for="studentId" class="form-label fw-semibold small text-uppercase text-muted">Matricule / identifiant</label>
-                                <div class="input-group input-group-lg">
-                                    <span class="input-group-text bg-white"><i class="bi bi-person-vcard"></i></span>
-                                    <input type="text" class="form-control" id="studentId" placeholder="Ex: DEV-2026-001" autocomplete="username" required>
-                                </div>
-                            </div>
-
-                            <div id="errorMessage" class="alert alert-danger small d-none py-2" role="alert"></div>
-
-                            <button type="submit" class="btn btn-brand btn-lg w-100">
-                                <i class="bi bi-box-arrow-in-right me-2"></i> Accéder à mon espace
-                            </button>
-                        </form>
-
-                        <div class="platform-card shadow-none bg-light p-3 mt-4">
-                            <div class="d-flex gap-3">
-                                <span class="icon-box icon-navy flex-shrink-0"><i class="bi bi-person-badge"></i></span>
-                                <div>
-                                    <h3 class="h6 fw-bold mb-1">Responsable de la plateforme</h3>
-                                    <p class="text-muted small mb-0">Espérant GENDANU, Data Analyst, formateur IT et développeur web.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-                </div>
-            </div>
-
-            <p class="text-center text-muted small mt-4 mb-0">&copy; 2026 Hoping_Service. Tous droits réservés.</p>
+<body class="welcome-page">
+    <header class="welcome-header">
+        <div class="welcome-header-inner">
+            <a class="welcome-brand" href="index.html"><span class="welcome-brand-mark"><i class="bi bi-mortarboard-fill"></i></span><span><strong>Hoping_Service</strong><small>Formation professionnelle &amp; encadrement IT</small></span></a>
+            <nav class="welcome-nav" aria-label="Navigation principale"><a class="welcome-nav-link" href="#presentation">Présentation</a><a class="welcome-search" href="#espaces" aria-label="Trouver votre espace"><i class="bi bi-search"></i></a></nav>
         </div>
+    </header>
+    <main>
+        <section class="welcome-hero" id="presentation">
+            <div class="welcome-hero-inner">
+                <div class="welcome-copy"><p class="welcome-eyebrow"><span></span> APPRENDRE AUJOURD'HUI</p><h1>Apprenez.<br><em>Pratiquez.</em><br>Progressez.</h1><p class="welcome-tagline">Votre espace de formation, simple et efficace.</p><p class="welcome-description">Des cours accessibles, des exercices concrets et un accompagnement pour développer des compétences utiles au quotidien.</p></div>
+                <div class="welcome-art" aria-hidden="true"><div class="art-orbit"></div><div class="art-shelf"><span></span><span></span><span></span><i></i></div><div class="art-plant"><i></i><i></i><i></i><b></b></div><div class="art-student"><div class="student-hair"></div><div class="student-neck"></div><div class="student-face"><i class="eye eye-left"></i><i class="eye eye-right"></i><i class="nose"></i><i class="smile"></i></div><div class="student-hood"></div><div class="student-arm"></div></div><div class="art-laptop"><div><i></i><i></i><i></i></div><span></span></div><div class="art-note"><i class="bi bi-code-slash"></i><span>Acquérez<br>des compétences</span></div><div class="art-book"><i class="bi bi-book-half"></i><span>Construisez<br>votre avenir</span></div><div class="art-chart"><i class="bi bi-bar-chart-fill"></i><span>Mettez en pratique</span></div><div class="art-stack"><b>DÉVELOPPEMENT</b><b>DATA</b><b>CYBERSÉCURITÉ</b></div></div>
+            </div>
+        </section>
+        <section class="welcome-spaces" id="espaces" aria-label="Choisissez votre espace">
+            <button class="space-card learner-space" id="openLogin" type="button"><span class="space-icon"><i class="bi bi-mortarboard-fill"></i></span><span class="space-copy"><strong>Espace Apprenant</strong><small>Accédez à vos cours, exercices et ressources.</small></span><span class="space-arrow"><i class="bi bi-arrow-right"></i></span></button>
+            <a class="space-card admin-space" href="admin.html"><span class="space-icon"><i class="bi bi-lock-fill"></i></span><span class="space-copy"><strong>Espace Admin</strong><small>Accès réservé à l'administration.</small></span><span class="space-arrow"><i class="bi bi-arrow-right"></i></span></a>
+        </section>
     </main>
-
+    <footer class="welcome-footer"><p><strong>Hoping_Service</strong><span>•</span> Apprendre. Pratiquer. Progresser.</p><p><i></i> Des compétences pour demain.</p></footer>
+    <dialog class="login-dialog" id="loginDialog" aria-labelledby="loginTitle"><div class="login-dialog-head"><span class="welcome-brand-mark"><i class="bi bi-mortarboard-fill"></i></span><button type="button" class="dialog-close" id="closeLogin" aria-label="Fermer"><i class="bi bi-x-lg"></i></button></div><span class="section-kicker teal mb-3"><i class="bi bi-key"></i> Connexion apprenant</span><h2 id="loginTitle">Bienvenue sur votre espace</h2><p class="login-dialog-description">Saisissez votre matricule pour retrouver les cours et ressources de votre promotion.</p>
+        <form id="loginForm" novalidate><label for="studentId" class="form-label">Matricule / identifiant</label><div class="input-group input-group-lg mb-3"><span class="input-group-text"><i class="bi bi-person-vcard"></i></span><input type="text" class="form-control" id="studentId" placeholder="Ex. DEV-2026-001" autocomplete="username" required></div><div id="errorMessage" class="alert alert-danger small d-none py-2" role="alert"></div><button type="submit" class="btn btn-brand btn-lg w-100"><i class="bi bi-box-arrow-in-right me-2"></i>Accéder à mon espace</button></form><p class="login-dialog-help">Un problème de connexion ? Contactez votre formateur.</p>
+    </dialog>
     <script src="assets/js/auth.js"></script>
+    <script>const loginDialog=document.getElementById('loginDialog');document.getElementById('openLogin').addEventListener('click',()=>{loginDialog.showModal();document.getElementById('studentId').focus()});document.getElementById('closeLogin').addEventListener('click',()=>loginDialog.close());loginDialog.addEventListener('click',e=>{if(e.target===loginDialog)loginDialog.close()});</script>
 </body>
 </html>

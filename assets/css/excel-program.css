@@ -1,0 +1,82 @@
+.excel-course-page { color: #173044; background: #f4f8f7; }
+.excel-course-page .navbar-custom { background: #102c3d; }
+.excel-course-page .navbar .container { max-width: 1220px; }
+.excel-course-page main { max-width: 1220px; }
+.excel-hero { position: relative; overflow: hidden; border-radius: 22px; background: linear-gradient(120deg,#102c3d 0%,#145b50 100%); box-shadow: 0 18px 48px rgba(16,44,61,.12); }
+.excel-hero::after { position: absolute; right: -85px; bottom: -180px; width: 380px; height: 380px; border: 1px solid #ffffff1e; border-radius: 50%; content: ""; box-shadow: 0 0 0 42px #ffffff08,0 0 0 84px #ffffff06; }
+.excel-hero .row { position: relative; z-index: 1; }
+.excel-hero h1 { max-width: 720px; font-size: clamp(2rem,4vw,3.35rem); line-height: 1.08; }
+.excel-hero p { max-width: 680px; }
+.excel-facts { gap: .75rem 1.25rem; }
+.excel-facts span { display: inline-flex; align-items: center; }
+.excel-facts i { color: #82e5cf; }
+.progress-card { border-radius: 16px; box-shadow: 0 8px 24px #061f3120; }
+.progress-card .progress { height: 10px; }
+.excel-profile,.excel-outcomes,.sessions-panel,.course-side-card { border-radius: 18px; }
+.excel-profile { padding: clamp(1.2rem,3vw,2rem); border: 1px solid #dfebe8; background: #fff; box-shadow: 0 8px 24px #16384c08; }
+.profile-intro { display: flex; align-items: center; gap: 16px; margin-bottom: 1.3rem; }
+.excel-profile-icon { display: grid; place-items: center; width: 52px; height: 52px; flex: 0 0 auto; border-radius: 15px; color: #0e8076; background: #e4f6f1; font-size: 1.35rem; }
+.excel-profile-kicker { color: #0e8076; font-size: .72rem; font-weight: 800; letter-spacing: .12em; }
+.profile-intro h2 { margin: .15rem 0 .3rem; font-size: 1.4rem; font-weight: 800; letter-spacing: -.03em; }
+.profile-intro p { max-width: 780px; margin: 0; color: #637382; font-size: .91rem; line-height: 1.55; }
+.profile-time { margin-left: auto; white-space: nowrap; color: #687984; font-size: .82rem; }
+.profile-time i { margin-right: .35rem; }
+.profile-quiz { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.profile-quiz fieldset { min-width: 0; margin: 0; padding: 14px; border: 1px solid #e3e9ed; border-radius: 13px; background: #fbfcfd; }
+.profile-quiz legend { float: none; width: auto; margin: 0 0 8px; font-size: .88rem; font-weight: 750; }
+.profile-quiz label { display: flex; align-items: flex-start; gap: 8px; padding: 5px 2px; color: #526273; font-size: .82rem; line-height: 1.35; cursor: pointer; }
+.profile-quiz input { flex: 0 0 auto; margin-top: 2px; accent-color: #0f8e82; }
+.profile-quiz-actions { display: flex; align-items: center; gap: 12px; margin-top: 16px; }
+.profile-quiz-actions .btn-brand { border-radius: 10px; background: #0e8076; }
+.profile-quiz-actions .btn-link { color: #647687; font-size: .84rem; text-decoration: none; }
+.profile-result { margin-top: 16px; padding: 15px 18px; border: 1px solid #cfe9e0; border-radius: 13px; color: #174a40; background: #eff9f5; }
+.profile-result strong { display: block; margin-bottom: 4px; }
+.profile-result p { margin: 0; font-size: .88rem; line-height: 1.5; }
+.profile-result .profile-corrections { margin-top: 8px; padding-top: 8px; border-top: 1px solid #d3e8e1; color: #5b726d; font-size: .8rem; }
+.excel-outcomes { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px 18px; border: 1px solid #dcebe7; background: #eaf6f3; }
+.excel-practice-note { display: flex; align-items: flex-start; gap: 10px; margin: 0 0 16px; padding: 11px 14px; border: 1px solid #dce7ef; border-radius: 11px; color: #53677a; background: #f8fbfd; font-size: .84rem; }
+.excel-practice-note i { margin-top: 2px; color: #0d8a7f; }
+.excel-practice-note p { margin: 0; }
+.excel-outcomes > div { display: inline-flex; align-items: center; gap: 8px; margin-right: 5px; color: #165f56; }.excel-outcomes > div i { font-size: 1.1rem; }.excel-outcomes strong { font-size: .85rem; }
+.excel-outcomes > span { padding: 6px 10px; border-radius: 999px; color: #4b6570; background: #fff; font-size: .76rem; }
+.sessions-panel { border-color: #e0e9e8; }
+.sessions-heading h2 { color: #173044; }
+.session-item { grid-template-columns: 42px 1fr auto; gap: 14px; }
+.session-number { color: #0d806f; background: #e6f6f1; }
+.session-copy h3 { color: #173044; }
+.session-tag { display: inline-flex; color: #688078; font-size: .73rem; font-weight: 650; }
+.session-check { color: #526a63; }
+.session-check input { accent-color: #11927d; }
+.chapter-lesson { margin: 12px 0 10px; border: 1px solid #e3ece9; border-radius: 11px; background: #f8fbfa; }
+.chapter-lesson summary { padding: 10px 13px; color: #14776b; font-size: .82rem; font-weight: 750; cursor: pointer; }
+.chapter-lesson[open] summary { border-bottom: 1px solid #e3ece9; }
+.lesson-content { padding: 13px; color: #526273; font-size: .87rem; line-height: 1.65; }
+.lesson-content p { display: block; margin: 0 0 12px; color: inherit; font-size: inherit; line-height: inherit; }
+.lesson-content p:last-child { margin-bottom: 0; }
+.lesson-content code { padding: 2px 5px; border-radius: 5px; color: #116a61; background: #e6f3f0; font-size: .85em; }
+.lesson-content kbd { padding: 2px 5px; border: 1px solid #d4dce2; border-radius: 4px; color: #445566; background: #fff; box-shadow: 0 1px 0 #d4dce2; font-size: .78em; }
+.lesson-example { margin: 12px 0; padding: 12px 14px; border-left: 3px solid #21a68f; border-radius: 0 9px 9px 0; background: #edf8f5; }
+.lesson-example strong { display: block; margin-bottom: 4px; color: #1a6258; font-size: .83rem; }
+.lesson-example p { margin: 0; }
+.lesson-content ol { display: grid; gap: 7px; margin: 10px 0 14px; padding-left: 1.2rem; }
+.excel-profile { width: min(1220px,calc(100% - 24px)); margin-right: auto; margin-left: auto; }
+.excel-course-page main .course-footer { display: none; }
+.excel-course-page > .course-footer { max-width: 1220px; margin: auto; }
+.course-progress-toggle { border-color: #d7e8e4; color: #24766c; font-size: .77rem; }
+.course-progress-toggle[aria-pressed="true"] { color: #fff; border-color: #0f8e7c; background: #0f8e7c; }
+.menu-card { border-color: #e1e9e7; border-radius: 16px; }
+.menu-card h2 { color: #173044; }
+.menu-link { font-size: .88rem; }
+.menu-link:hover { color: #087c70; background: #e7f5f2; }
+.side-icon { border-radius: 12px; }
+.course-footer { padding-top: 1.5rem; }
+@media (max-width: 767.98px) {
+    .profile-intro { align-items: flex-start; }
+    .excel-profile-icon { width: 44px; height: 44px; }
+    .profile-time { display: none; }
+    .profile-quiz { grid-template-columns: 1fr; }
+    .excel-outcomes { align-items: flex-start; }
+    .excel-outcomes > div { width: 100%; }
+    .session-item { grid-template-columns: 36px 1fr; }
+    .session-check { grid-column: 2; padding-top: 0; }
+}
