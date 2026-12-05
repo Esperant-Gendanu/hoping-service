@@ -1,0 +1,42 @@
+.course-path { margin: 0 0 2rem; padding: clamp(1.2rem,3vw,2rem); border: 1px solid #dfeae7; border-radius: 20px; background: #fff; box-shadow: 0 8px 24px #16384c08; color: #173044; }
+.course-path-head { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1.25rem; }
+.course-path-head h2 { margin: .15rem 0 0; font-size:1.45rem; font-weight:800; letter-spacing:-.03em; }
+.course-path-kicker { color:#0e8076; font-size:.72rem; font-weight:800; letter-spacing:.12em; }
+.course-path-count { color:#627585; font-size:.85rem; }
+.course-path-list { display:grid; gap:12px; }
+.course-path-item { display:grid; grid-template-columns:42px minmax(0,1fr) auto; gap:14px; align-items:start; padding:16px; border:1px solid #e4ece9; border-radius:14px; background:#fbfdfc; }
+.course-path-number { display:grid; place-items:center; width:38px; height:38px; border-radius:12px; color:#0d806f; background:#e6f6f1; font-weight:800; font-size:.82rem; }
+.course-path-copy h3 { margin:2px 0 5px; font-size:1rem; font-weight:800; color:#173044; }
+.course-path-copy > p { margin:0; color:#667786; font-size:.87rem; line-height:1.55; }
+.course-path-item details { margin-top:11px; border:1px solid #e3ece9; border-radius:10px; background:#fff; }
+.course-path-item summary { padding:9px 12px; color:#14776b; font-size:.82rem; font-weight:750; cursor:pointer; }
+.course-path-item details[open] summary { border-bottom:1px solid #e3ece9; }
+.course-path-lesson { padding:12px; color:#526273; font-size:.86rem; line-height:1.65; }
+.course-path-lesson p { margin:0 0 10px; }
+.course-path-lesson p:last-child { margin:0; }
+.course-path-lesson strong { color:#214d45; }
+.course-path-check { display:flex; align-items:center; gap:7px; padding-top:8px; color:#526a63; font-size:.78rem; white-space:nowrap; cursor:pointer; }
+.course-path-check input { accent-color:#11927d; }
+.course-path-completion { margin-top:14px; padding:12px 14px; border-radius:11px; background:#eaf6f3; color:#165f56; font-size:.87rem; }
+.course-path-completion strong { margin-right:5px; }
+.course-path-quiz { margin-top:18px; padding:16px; border-radius:13px; background:#f4f8fb; }
+.course-path-quiz h3 { margin:0 0 7px; font-size:1rem; font-weight:800; }
+.course-path-quiz > p { margin:0 0 13px; color:#637487; font-size:.83rem; line-height:1.5; }
+.course-path-quiz form { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+.course-path-quiz fieldset { min-width:0; margin:0; padding:12px; border:1px solid #e0e7ee; border-radius:11px; background:#fff; }
+.course-path-quiz legend { float:none; width:auto; margin:0 0 7px; color:#293f55; font-size:.83rem; font-weight:750; }
+.course-path-quiz label { display:flex; align-items:flex-start; gap:7px; padding:4px 1px; color:#526273; font-size:.78rem; line-height:1.4; cursor:pointer; }
+.course-path-quiz input { flex:0 0 auto; margin-top:3px; accent-color:#0f8e82; }
+.course-path-quiz form > button { grid-column:1/-1; justify-self:start; }
+.course-quiz-result { display:none; margin-top:13px; padding:11px 13px; border-radius:10px; color:#755b20; background:#fff5d9; font-size:.85rem; }
+.course-quiz-result.is-visible { display:block; }
+.course-quiz-result.is-award { color:#17634f; background:#e8f6ef; }
+body.course-module .hero-card { overflow:hidden; border-radius:22px; background:linear-gradient(120deg,#102c3d,#145b50); box-shadow:0 18px 48px #102c3d1f; }
+body.course-module .hero-card h1, body.course-module .hero-card p { color:#fff !important; }
+body.course-module .hero-card p { opacity:.82; }
+body.course-module .platform-card, body.course-module .resource-card, body.course-module .menu-card, body.course-module .course-support { border-radius:16px; }
+body.course-module .menu-card { position:sticky; top:1rem; border:1px solid #e1e9e7; background:#fff; }
+.module-back-link { display:inline-flex; align-items:center; gap:.6rem; padding:.65rem .9rem; border:1px solid #ffffff40; border-radius:11px; color:#fff !important; font-size:.92rem; transition:background .18s ease,border-color .18s ease; }
+.module-back-link:hover, .module-back-link:focus-visible { border-color:#ffffff80; background:#ffffff14; }
+.module-back-link i { font-size:1.05rem; }
+@media(max-width:767.98px) { .course-path-head { align-items:flex-start; flex-direction:column; gap:.25rem; }.course-path-item { grid-template-columns:36px minmax(0,1fr); padding:13px; }.course-path-number { width:34px; height:34px; }.course-path-check { grid-column:2; padding-top:0; }.course-path-quiz form { grid-template-columns:1fr; } }

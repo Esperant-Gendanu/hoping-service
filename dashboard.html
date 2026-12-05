@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>document.documentElement.classList.add("site-loading")</script>
     <meta name="description" content="Tableau de bord apprenant Hoping_Service.">
     <title>Tableau de bord | Hoping_Service</title>
     <script src="assets/js/auth-guard.js"></script>
@@ -10,6 +11,8 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/module.css">
+    <link rel="stylesheet" href="assets/css/loading.css">
+    <script src="assets/js/loading.js" defer></script>
 </head>
 <body class="dashboard-page">
     <nav class="navbar navbar-expand-lg navbar-dark navbar-custom py-3 module-topbar">
@@ -36,8 +39,8 @@
         <a class="side-nav-item active" href="#accueil"><i class="bi bi-house-door-fill"></i> Accueil</a>
         <a class="side-nav-item" href="#modules"><i class="bi bi-columns-gap"></i> Mes formations</a>
         <a class="side-nav-item" href="#modules"><i class="bi bi-journal-check"></i> Mes exercices</a>
-        <a class="side-nav-item" href="#modules"><i class="bi bi-award"></i> Mes évaluations</a>
-        <a class="side-nav-item" href="#modules"><i class="bi bi-patch-check"></i> Mes certificats</a>
+        <a class="side-nav-item" href="#certificats"><i class="bi bi-award"></i> Mes évaluations</a>
+        <a class="side-nav-item" href="#certificats"><i class="bi bi-patch-check"></i> Mes certificats</a>
         <a class="side-nav-item" href="#modules"><i class="bi bi-briefcase"></i> Ressources</a>
         <a class="side-nav-item side-nav-support" href="a-propos.html"><i class="bi bi-question-circle"></i> Aide &amp; support</a>
     </nav><div class="sidebar-foot"><strong>Hoping_Service</strong><small>Apprendre. Pratiquer. Progresser.</small></div></aside>
@@ -143,6 +146,13 @@
             </div>
         </section>
 
+        <section class="credential-panel mb-4" id="certificats" aria-labelledby="credentialTitle">
+            <div class="credential-heading"><span class="credential-emblem"><i class="bi bi-award-fill"></i></span><div><span class="credential-kicker">VOS RÉUSSITES</span><h2 id="credentialTitle">Badges et certificat</h2></div></div>
+            <p class="credential-intro">Chaque module validé avec au moins 4/6 au quiz donne un badge de réussite. Le score parfait de 6/6 donne le badge niveau supérieur.</p>
+            <div class="badge-grid" id="moduleBadges" aria-live="polite"></div>
+            <div class="certificate-status" id="certificateStatus" role="status"><i class="bi bi-info-circle-fill"></i><p>Le certificat officiel sera remis après la séance du jury, une fois la formation générale terminée.</p></div>
+        </section>
+
         <section class="platform-card module-note shadow-none p-4 mb-4">
             <div class="row align-items-center g-3">
                 <div class="col-lg-8">
@@ -190,7 +200,47 @@
             document.getElementById("overallPercent").textContent = `${overall}%`;
             document.getElementById("overallRing").style.setProperty("--progress", `${overall * 3.6}deg`);
             document.getElementById("overallModules").textContent = `${completed} module${completed === 1 ? "" : "s"} terminé${completed === 1 ? "" : "s"} sur ${assigned.length}`;
+            renderCredentials(moduleCards.filter((card) => !Array.isArray(currentUser.modules) || currentUser.modules.includes(card.dataset.moduleId)));
         }
+
+        function renderCredentials(assignedCards) {
+            const badgeGrid = document.getElementById("moduleBadges");
+            const status = document.getElementById("certificateStatus");
+            let allModulesComplete = assignedCards.length > 0;
+            badgeGrid.replaceChildren();
+            assignedCards.forEach((card) => {
+                const moduleId = card.dataset.moduleId;
+                const progress = HopingProgress.getModule(moduleId);
+                const quiz = HopingProgress.getQuizResult(moduleId);
+                const earned = progress.percent === 100 && quiz && quiz.score >= 4;
+                allModulesComplete = allModulesComplete && progress.percent === 100;
+                const tile = document.createElement("article");
+                tile.className = `badge-tile${earned ? " is-earned" : ""}${earned && quiz.score === 6 ? " is-superior" : ""}`;
+                const icon = document.createElement("span");
+                icon.className = "badge-medal";
+                icon.innerHTML = `<i class="bi ${earned ? (quiz.score === 6 ? "bi-stars" : "bi-award-fill") : "bi-lock-fill"}"></i>`;
+                const copy = document.createElement("div");
+                const title = document.createElement("strong");
+                title.textContent = card.querySelector("h3").textContent;
+                const detail = document.createElement("span");
+                detail.textContent = earned
+                    ? `${quiz.score}/6 · ${quiz.score === 6 ? "Niveau supérieur" : "Module validé"}`
+                    : progress.percent < 100
+                        ? `Parcours : ${progress.percent}%`
+                        : quiz ? `${quiz.score}/6 · badge à partir de 4/6` : "Quiz final à effectuer";
+                copy.append(title, detail);
+                tile.append(icon, copy);
+                badgeGrid.append(tile);
+            });
+            status.classList.toggle("is-ready", allModulesComplete);
+            status.innerHTML = allModulesComplete
+                ? '<i class="bi bi-people-fill"></i><p><strong>Formation générale terminée.</strong> Le certificat officiel sera délivré après votre séance devant le jury.</p>'
+                : '<i class="bi bi-info-circle-fill"></i><p>Le certificat officiel sera remis après la séance du jury, une fois la formation générale terminée.</p>';
+        }
+
+        window.addEventListener("hoping:progress-updated", () => {
+            if (currentUser) renderCredentials(moduleCards.filter((card) => !Array.isArray(currentUser.modules) || currentUser.modules.includes(card.dataset.moduleId)));
+        });
     </script>
 </body>
 </html>

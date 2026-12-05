@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>document.documentElement.classList.add("site-loading")</script>
 <meta name="description" content="Apprenez Excel pas à pas avec 10 chapitres, des exemples guidés, des exercices pratiques et un quiz final.">
 <title>Excel débutant — 10 chapitres | Hoping_Service</title>
 <script src="../assets/js/auth-guard.js"></script>
@@ -9,9 +10,13 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
 <link rel="stylesheet" href="../assets/css/excel-program.css">
+<link rel="stylesheet" href="../assets/css/module-assistant.css">
+<link rel="stylesheet" href="../assets/css/loading.css">
+<script src="../assets/js/loading.js" defer></script>
+<script src="../assets/js/module-assistant.js" defer></script>
 </head>
-<body class="excel-course-page">
-<nav class="navbar navbar-dark navbar-custom py-3"><div class="container"><a class="navbar-brand fw-bold" href="../dashboard.html"><i class="bi bi-arrow-left me-2"></i>Mes formations</a><a href="#positionnement" class="nav-link-soft">Quiz final <i class="bi bi-arrow-down-short ms-1"></i></a></div></nav>
+<body class="excel-course-page" data-course="MOD-BUR02">
+<nav class="navbar navbar-dark navbar-custom py-3"><div class="container"><a class="navbar-brand module-back-link" href="../dashboard.html"><i class="bi bi-arrow-left" aria-hidden="true"></i><span>Retour au tableau de bord</span></a><a href="#positionnement" class="nav-link-soft">Quiz final <i class="bi bi-arrow-down-short ms-1"></i></a></div></nav>
 <main class="container py-4 py-lg-5">
 <section class="excel-hero mb-4"><div class="row align-items-center g-4"><div class="col-lg-8"><span class="excel-eyebrow"><i class="bi bi-mortarboard"></i> PARCOURS GUIDÉ · NIVEAU DÉBUTANT</span><h1>Excel, de zéro à vos premiers tableaux de bord</h1><p>Un parcours progressif et concret pour apprendre à organiser vos données, automatiser vos calculs et présenter des résultats clairs.</p><div class="excel-facts"><span><i class="bi bi-collection"></i> 10 chapitres</span><span><i class="bi bi-clock"></i> 5 à 7 heures</span><span><i class="bi bi-laptop"></i> Exercices pratiques</span><span><i class="bi bi-infinity"></i> À votre rythme</span></div></div><div class="col-lg-4"><div class="progress-card"><div class="d-flex justify-content-between mb-2"><strong>Votre progression</strong><span id="progressLabel">0 / 10</span></div><div class="progress"><div id="progressBar" class="progress-bar" style="width:0%"></div></div><small id="progressHint">Validez un chapitre après avoir réalisé son activité.</small></div></div></div></section>
 <div class="excel-practice-note"><i class="bi bi-info-circle"></i><p>Pour suivre les exercices, ouvrez Excel ou LibreOffice Calc à côté du cours. Les noms de certains boutons peuvent varier selon la version.</p></div>
@@ -49,6 +54,7 @@
     const bar = document.getElementById('progressBar');
     const hint = document.getElementById('progressHint');
     const initial = HopingProgress.readAll()['MOD-BUR02'];
+    const initialItems = initial?.totalItems === checks.length ? initial.completedItems || [] : [];
 
     function renderProgress() {
         const completed = checks.filter((check) => check.checked).length;
@@ -60,7 +66,7 @@
     }
 
     checks.forEach((check) => {
-        check.checked = (initial?.completedItems || []).includes(check.dataset.session);
+        check.checked = initialItems.includes(check.dataset.session);
         check.addEventListener('change', () => {
             const completed = checks.filter((item) => item.checked).map((item) => item.dataset.session);
             HopingProgress.saveModule('MOD-BUR02', completed, checks.length);
@@ -82,6 +88,14 @@
         const recommendation = document.createElement('p');
         recommendation.textContent = profile.recommendation;
         resultBox.append(heading, recommendation);
+        const award = document.createElement('p');
+        award.className = 'profile-corrections';
+        award.textContent = profile.score === 6
+            ? 'Badge niveau supérieur : quiz réussi avec 6/6. Il apparaîtra dans votre tableau de bord après validation du parcours.'
+            : profile.score >= 4
+                ? 'Badge de réussite : quiz validé. Il apparaîtra dans votre tableau de bord après validation du parcours.'
+                : 'Badge non obtenu pour le moment : révisez les chapitres et retentez le quiz (4/6 minimum).';
+        resultBox.append(award);
         if (profile.missed?.length) {
             const corrections = document.createElement('p');
             corrections.className = 'profile-corrections';
@@ -97,6 +111,7 @@
             if (option) option.checked = true;
         });
         showProfile(savedProfile);
+        HopingProgress.saveQuizResult('MOD-BUR02', { score: savedProfile.score, total: savedProfile.total, completedAt: new Date().toISOString() });
     }
 
     quiz.addEventListener('submit', (event) => {
@@ -126,12 +141,14 @@
         const missed = answers.flatMap((answer, index) => answer === correctAnswers[index] ? [] : [explanations[index]]);
         const profile = { version: 2, score, total: correctAnswers.length, level, recommendation, answers, missed };
         HopingProgress.saveProfile('MOD-BUR02', profile);
+        HopingProgress.saveQuizResult('MOD-BUR02', { score, total: correctAnswers.length, completedAt: new Date().toISOString() });
         showProfile(profile);
     });
 
     document.getElementById('resetProfile').addEventListener('click', () => {
         quiz.reset();
         HopingProgress.saveProfile('MOD-BUR02', null);
+        HopingProgress.saveQuizResult('MOD-BUR02', null);
         showProfile(null);
     });
 })();

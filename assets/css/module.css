@@ -58,6 +58,29 @@
 .module-note p { margin: 0; color: #71829f; }
 .module-note::before { display: grid; place-items: center; width: 62px; height: 62px; flex: 0 0 auto; border-radius: 17px; content: "▤"; color: #526888; background: #f3f6fb; font-size: 1.8rem; }
 .module-note::after { margin-left: auto; color: #647792; content: "Hoping_Service"; }
+.credential-panel { padding: clamp(20px,3vw,30px); border: 1px solid #e2eaf2; border-radius: 18px; background: #fff; box-shadow: 0 5px 18px #19355a07; }
+.credential-heading { display:flex; align-items:center; gap:14px; margin-bottom:12px; }
+.credential-emblem { display:grid; place-items:center; width:54px; height:54px; flex:0 0 auto; border-radius:16px; color:#997018; background:#fff4d8; font-size:1.45rem; }
+.credential-kicker { color:#a17716; font-size:.7rem; font-weight:800; letter-spacing:.12em; }
+.credential-heading h2 { margin:2px 0 0; color:#10233f; font-size:1.35rem; font-weight:800; letter-spacing:-.03em; }
+.credential-intro { max-width:780px; margin:0 0 18px; color:#687b91; font-size:.9rem; line-height:1.55; }
+.badge-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:11px; }
+.badge-tile { display:flex; align-items:center; gap:12px; min-height:76px; padding:13px; border:1px solid #e7ebf0; border-radius:13px; background:#f8fafc; }
+.badge-medal { display:grid; place-items:center; width:43px; height:43px; flex:0 0 auto; border-radius:50%; color:#91a0b1; background:#edf1f5; font-size:1.15rem; }
+.badge-tile > div { display:grid; gap:3px; min-width:0; }
+.badge-tile strong { overflow:hidden; color:#364b62; font-size:.84rem; text-overflow:ellipsis; white-space:nowrap; }
+.badge-tile > div > span { color:#78889a; font-size:.76rem; }
+.badge-tile.is-earned { border-color:#d9ece4; background:#f1faf6; }
+.badge-tile.is-earned .badge-medal { color:#087b68; background:#d8f1e7; }
+.badge-tile.is-earned strong { color:#155d4f; }
+.badge-tile.is-superior { border-color:#f1dfb2; background:#fffbef; }
+.badge-tile.is-superior .badge-medal { color:#a87808; background:#ffefbd; }
+.badge-tile.is-superior strong { color:#735410; }
+.certificate-status { display:flex; align-items:flex-start; gap:11px; margin-top:17px; padding:14px 16px; border:1px solid #dce7f3; border-radius:12px; color:#536b85; background:#f5f9fd; }
+.certificate-status i { margin-top:2px; color:#397bb9; }
+.certificate-status p { margin:0; font-size:.88rem; line-height:1.5; }
+.certificate-status.is-ready { border-color:#cde8db; color:#235f4b; background:#eff9f3; }
+.certificate-status.is-ready i { color:#16825c; }
 @media (max-width: 1100px) {
     .module-sidebar { flex-basis: 215px; }
     .module-main { width: calc(100% - 215px); padding: 32px 22px !important; }

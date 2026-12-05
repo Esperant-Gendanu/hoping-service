@@ -17,6 +17,7 @@
     function saveModule(moduleId, completedItems, totalItems) {
         const all = readAll();
         all[moduleId] = {
+            ...(all[moduleId] || {}),
             completedItems: [...new Set(completedItems.map(String))],
             totalItems: Math.max(1, Number(totalItems) || 1)
         };
@@ -33,6 +34,19 @@
         all[moduleId] = all[moduleId] || { completedItems: [], totalItems: 1 };
         all[moduleId].profile = profile;
         localStorage.setItem(STORAGE_PREFIX + currentUser.id, JSON.stringify(all));
+    }
+
+    function getQuizResult(moduleId) {
+        return readAll()[moduleId]?.quizResult || null;
+    }
+
+    function saveQuizResult(moduleId, result) {
+        const all = readAll();
+        all[moduleId] = all[moduleId] || { completedItems: [], totalItems: 1 };
+        if (result) all[moduleId].quizResult = result;
+        else delete all[moduleId].quizResult;
+        localStorage.setItem(STORAGE_PREFIX + currentUser.id, JSON.stringify(all));
+        window.dispatchEvent(new CustomEvent("hoping:progress-updated", { detail: { moduleId } }));
     }
 
     function getModule(moduleId, totalItems) {
@@ -99,5 +113,5 @@
         update();
     }
 
-    window.HopingProgress = { readAll, saveModule, getModule, getProfile, saveProfile, trackSections };
+    window.HopingProgress = { readAll, saveModule, getModule, getProfile, saveProfile, getQuizResult, saveQuizResult, trackSections };
 })();

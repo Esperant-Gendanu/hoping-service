@@ -47,6 +47,18 @@
       "MOD-IA04"
     ]
   },
+   {
+    "id": "TS-KS2026",
+    "nom": "KASANDA",
+    "prenom": "Serge",
+    "promotion": "Bureautique",
+    "modules": [
+      "MOD-INF01",
+      "MOD-BUR02",
+      "MOD-PRO03",
+      "MOD-IA04"
+    ]
+  },
   {
     "id": "TS-AY2026",
     "nom": "Yayogo",
@@ -59,7 +71,7 @@
     ]
   },
   {
-    "id": "TS-AY2026",
+    "id": "TS-IS2026",
     "nom": "Isunzu",
     "prenom": "William",
     "promotion": "BUREAUTIQUE-1",
@@ -71,3 +83,4 @@
     ]
   }
 ]
+    

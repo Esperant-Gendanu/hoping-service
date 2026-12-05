@@ -1,13 +1,19 @@
 const LOCAL_STUDENTS_KEY = "hopingStudentsData";
 
-async function loadStudents() {
+function normalizeStudentId(value) {
+    return String(value || "").trim().toLocaleUpperCase("fr").replace(/\s+/g, "");
+}
+
+async function findStudent(inputId) {
     const localStudents = localStorage.getItem(LOCAL_STUDENTS_KEY);
+    const normalizedId = normalizeStudentId(inputId);
 
     if (localStudents) {
         try {
             const parsedStudents = JSON.parse(localStudents);
             if (Array.isArray(parsedStudents)) {
-                return parsedStudents;
+                const localMatch = parsedStudents.find((student) => normalizeStudentId(student.id) === normalizedId);
+                if (localMatch) return localMatch;
             }
         } catch (error) {
             localStorage.removeItem(LOCAL_STUDENTS_KEY);
@@ -17,7 +23,9 @@ async function loadStudents() {
     const response = await fetch("data/students.json", { cache: "no-store" });
     if (!response.ok) throw new Error("Impossible de charger les données.");
 
-    return response.json();
+    const publishedStudents = await response.json();
+    if (!Array.isArray(publishedStudents)) throw new Error("La liste des apprenants est invalide.");
+    return publishedStudents.find((student) => normalizeStudentId(student.id) === normalizedId) || null;
 }
 
 document.getElementById("loginForm").addEventListener("submit", async function(e) {
@@ -28,8 +36,7 @@ document.getElementById("loginForm").addEventListener("submit", async function(e
     errorDiv.classList.add("d-none");
 
     try {
-        const students = await loadStudents();
-        const student = students.find((s) => s.id === inputId);
+        const student = await findStudent(inputId);
 
         if (student) {
             localStorage.setItem("currentUser", JSON.stringify(student));

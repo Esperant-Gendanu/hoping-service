@@ -1,5 +1,7 @@
 .excel-course-page { color: #173044; background: #f4f8f7; }
 .excel-course-page .navbar-custom { background: #102c3d; }
+.excel-course-page .module-back-link { display: inline-flex; align-items: center; gap: .6rem; padding: .65rem .9rem; border: 1px solid #ffffff40; border-radius: 11px; color: #fff; font-size: .92rem; transition: background .18s ease, border-color .18s ease; }
+.excel-course-page .module-back-link:hover, .excel-course-page .module-back-link:focus-visible { border-color: #ffffff80; background: #ffffff14; }
 .excel-course-page .navbar .container { max-width: 1220px; }
 .excel-course-page main { max-width: 1220px; }
 .excel-hero { position: relative; overflow: hidden; border-radius: 22px; background: linear-gradient(120deg,#102c3d 0%,#145b50 100%); box-shadow: 0 18px 48px rgba(16,44,61,.12); }
