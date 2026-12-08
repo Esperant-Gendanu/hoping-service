@@ -1,8 +1,8 @@
 [
   {
-    "id": "TS-AB2026",
-    "nom": "BEYA",
-    "prenom": "Alice",
+    "id": "Willy-2026",
+    "nom": "ISUNGU",
+    "prenom": "Mr,William",
     "promotion": "BUREAUTIQUE-1",
     "modules": [
       "MOD-INF01",
@@ -12,9 +12,9 @@
     ]
   },
   {
-    "id": "TS-BK2026",
+    "id": "Bernisse-2026",
     "nom": "Kikandu",
-    "prenom": "Bernisse",
+    "prenom": "Mdlle,Bernisse",
     "promotion": "BUREAUTIQUE-1",
     "modules": [
       "MOD-INF01",
@@ -24,9 +24,9 @@
     ]
   },
   {
-    "id": "TS-CL2026",
-    "nom": "LILOKU",
-    "prenom": "CHRIST",
+    "id": "Nancy-2026",
+    "nom": "NDONGALA",
+    "prenom": "NANCY",
     "promotion": "BUREAUTIQUE-1",
     "modules": [
       "MOD-INF01",
@@ -36,9 +36,9 @@
     ]
   },
   {
-    "id": "TS-RL2026",
-    "nom": "LUPUNGU",
-    "prenom": "Renatte",
+    "id": "Jeremie-2026",
+    "nom": "SANGA",
+    "prenom": "Coach Jeremie",
     "promotion": "Bureautique",
     "modules": [
       "MOD-INF01",
@@ -48,9 +48,9 @@
     ]
   },
    {
-    "id": "TS-KS202",
-    "nom": "KASANDA",
-    "prenom": "Serge",
+    "id": "Franck-2026",
+    "nom": "ABULU",
+    "prenom": "Franck",
     "promotion": "Bureautique",
     "modules": [
       "MOD-INF01",
@@ -68,18 +68,6 @@
      
       "MOD-PRO03"
       
-    ]
-  },
-  {
-    "id": "TS-IS2026",
-    "nom": "Isunzu",
-    "prenom": "William",
-    "promotion": "BUREAUTIQUE-1",
-    "modules": [
-      "MOD-INF01",
-      "MOD-BUR02",
-      "MOD-PRO03",
-      "MOD-IA04"
     ]
   }
 ]
