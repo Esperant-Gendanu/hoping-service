@@ -11,6 +11,30 @@
       "MOD-IA04"
     ]
   },
+    {
+    "id": "Franck-2026",
+    "nom": "ABULU",
+    "prenom": "Mr,Franck",
+    "promotion": "BUREAUTIQUE-1",
+    "modules": [
+      "MOD-INF01",
+      "MOD-BUR02",
+      "MOD-PRO03",
+      "MOD-IA04"
+    ]
+  },
+    {
+    "id": "Auguy-2026",
+    "nom": "KIJI",
+    "prenom": "Mr,Auguy",
+    "promotion": "BUREAUTIQUE-1",
+    "modules": [
+      "MOD-INF01",  
+      "MOD-BUR02",
+      "MOD-PRO03",
+      "MOD-IA04"
+    ]
+  },
   {
     "id": "Bernisse-2026",
     "nom": "Kikandu",
